@@ -1,0 +1,17 @@
+{
+  "build": "5hwy-546f3a",
+  "stack": [
+    "lua",
+    "go",
+    "bash",
+    "rust"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 820,
+  "rev": "svwv-f307"
+}
+# euq6km
