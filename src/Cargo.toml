@@ -1,0 +1,8 @@
+[package]
+name = "mod_menu_dayz"
+version = "0.2.1"
+edition = "2021"
+
+[dependencies]
+# fgey-7b6e
+# ejk4um
