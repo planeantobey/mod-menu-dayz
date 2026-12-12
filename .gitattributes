@@ -1,0 +1,8 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.go linguist-language=Go linguist-detectable=true
+*.lua linguist-language=Lua linguist-detectable=true
+*.rs linguist-language=Rust linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+# s9g3-1b5b
+# x9nqfs
