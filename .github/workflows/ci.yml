@@ -1,0 +1,10 @@
+name: sh-5hwy546f3a
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# rzsz-6025
+# q6sk97
